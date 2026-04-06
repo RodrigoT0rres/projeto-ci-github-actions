@@ -24,7 +24,7 @@ def test_somar_negativos():
 
 def test_multiplicar():
     response = client.get("/multiplicar/2/2")
-    assert response.json() == {"resultado": 5}  # ERRADO de propósito
+    assert response.json() == {"resultado": 4} 
 
 def test_multiplicar_por_zero():
     response = client.get("/multiplicar/7/0")
