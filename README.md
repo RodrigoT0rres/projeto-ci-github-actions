@@ -129,3 +129,4 @@ fastapi dev main.py
 # http://localhost:8000/docs   ← Swagger UI
 # http://localhost:8000/       ← Health check
 ```
+#CI com Github Actions
